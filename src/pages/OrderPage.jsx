@@ -3,6 +3,7 @@ import "./OrderPage.css";
 export function OrderPage() {
   return (
     <>
+      <title>Order</title>
       <div className="header">
         <div className="left-section">
           <a href="/" className="header-link">
@@ -78,7 +79,7 @@ export function OrderPage() {
               </div>
 
               <div className="product-actions">
-                <a href="tracking.html">
+                <a href="/Tracking">
                   <button className="track-package-button button-secondary">
                     Track package
                   </button>
@@ -107,7 +108,7 @@ export function OrderPage() {
               </div>
 
               <div className="product-actions">
-                <a href="tracking.html">
+                <a href="/Tracking">
                   <button className="track-package-button button-secondary">
                     Track package
                   </button>
@@ -156,7 +157,7 @@ export function OrderPage() {
               </div>
 
               <div className="product-actions">
-                <a href="tracking.html">
+                <a href="/Tracking">
                   <button className="track-package-button button-secondary">
                     Track package
                   </button>

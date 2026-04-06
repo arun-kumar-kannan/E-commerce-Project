@@ -1,5 +1,6 @@
 import "./OrderPage.css";
 import { Header } from "../components/Header";
+import { Link } from "react-router-dom";
 
 export function OrderPage() {
   return (
@@ -53,11 +54,11 @@ export function OrderPage() {
               </div>
 
               <div className="product-actions">
-                <a href="/Tracking">
+                <Link to="/Tracking">
                   <button className="track-package-button button-secondary">
                     Track package
                   </button>
-                </a>
+                </Link>
               </div>
 
               <div className="product-image-container">
@@ -82,11 +83,11 @@ export function OrderPage() {
               </div>
 
               <div className="product-actions">
-                <a href="/Tracking">
+                <Link to="/Tracking">
                   <button className="track-package-button button-secondary">
                     Track package
                   </button>
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -131,11 +132,11 @@ export function OrderPage() {
               </div>
 
               <div className="product-actions">
-                <a href="/Tracking">
+                <Link to="/Tracking">
                   <button className="track-package-button button-secondary">
                     Track package
                   </button>
-                </a>
+                </Link>
               </div>
             </div>
           </div>
